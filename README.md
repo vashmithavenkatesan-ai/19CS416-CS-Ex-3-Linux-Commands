@@ -1,5 +1,5 @@
-# Developed by: GOPIKA S
-# Register number : 212225230082
+# Developed by: Vashmitha V
+# Register number : 212225240180
 
 # 19CS416-CS-Ex-3-Linux-Commands
 
